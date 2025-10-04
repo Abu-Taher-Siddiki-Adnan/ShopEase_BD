@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase BD | Your Trusted Online Store</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563eb',
+                        secondary: '#1e40af',
+                        accent: '#f59e0b',
+                        bdgreen: '#15803d'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-sans bg-gray-50">
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <nav class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <a href="#" class="text-2xl font-bold text-primary flex items-center">
+                    <i class="fas fa-store mr-2 text-bdgreen"></i>
+                    ShopEase<span class="text-bdgreen">BD</span>
+                </a>
+            </div>
+
+            <div class="hidden md:flex space-x-8">
+                <a href="#" class="text-gray-700 hover:text-primary font-medium transition duration-300">Home</a>
+                <a href="#products"
+                    class="text-gray-700 hover:text-primary font-medium transition duration-300">Products</a>
+                <a href="#reviews"
+                    class="text-gray-700 hover:text-primary font-medium transition duration-300">Reviews</a>
+                <a href="#contact"
+                    class="text-gray-700 hover:text-primary font-medium transition duration-300">Contact</a>
+                <a href="#" class="text-gray-700 hover:text-primary font-medium transition duration-300">
+                    <i class="fas fa-shopping-cart"></i>
+                </a>
+            </div>
+
+            <div class="md:hidden">
+                <input type="checkbox" id="menu-toggle" class="hidden peer">
+                <label for="menu-toggle" class="cursor-pointer text-gray-700">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </label>
+
+                <div class="absolute hidden peer-checked:block bg-white w-full left-0 top-16 shadow-lg py-2 px-4">
+                    <a href="#" class="block py-2 text-gray-700 hover:text-primary transition duration-300">Home</a>
+                    <a href="#products"
+                        class="block py-2 text-gray-700 hover:text-primary transition duration-300">Products</a>
+                    <a href="#reviews"
+                        class="block py-2 text-gray-700 hover:text-primary transition duration-300">Reviews</a>
+                    <a href="#contact"
+                        class="block py-2 text-gray-700 hover:text-primary transition duration-300">Contact</a>
+                    <a href="#" class="block py-2 text-gray-700 hover:text-primary transition duration-300">
+                        <i class="fas fa-shopping-cart mr-2"></i>Cart
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-r from-primary to-bdgreen text-white py-16 md:py-24">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">Welcome to ShopEase BD</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto">Your trusted online store for quality products at the
+                best prices in Bangladesh</p>
+            <a href="#products"
+                class="inline-block bg-accent text-white font-bold py-3 px-8 rounded-lg shadow-lg hover:bg-yellow-500 transition duration-300">Shop
+                Now</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-4 text-gray-800">Featured Products</h2>
+            <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">Discover our handpicked selection of quality
+                products that offer the best value for your money</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Product 1 -->
+                <div
+                    class="bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-xl border border-gray-100">
+                    <div class="relative">
+                        <img src="assets/images/Headphone.jpg" alt="Wireless Headphones"
+                            class="w-full h-56 object-cover">
+                        <span
+                            class="absolute top-4 left-4 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded">Popular</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-gray-800">Wireless Headphones</h3>
+                        <p class="text-gray-600 mb-4 text-sm">Premium sound quality with active noise cancellation.
+                            Perfect for music lovers and professionals.</p>
+                        <div class="flex justify-between items-center mb-4">
+                            <div>
+                                <span class="text-2xl font-bold text-primary">৳ 4,299</span>
+                                <span class="text-sm text-gray-500 line-through ml-2">৳ 5,499</span>
+                            </div>
+                        </div>
+                        <div class="flex space-x-2">
+                            <button
+                                class="flex-1 bg-primary text-white py-2 px-4 rounded-lg hover:bg-secondary transition duration-300 flex items-center justify-center">
+                                <i class="fas fa-cart-plus mr-2"></i> Add to Cart
+                            </button>
+                            <button
+                                class="flex-1 bg-bdgreen text-white py-2 px-4 rounded-lg hover:bg-green-700 transition duration-300 flex items-center justify-center">
+                                <i class="fas fa-bolt mr-2"></i> Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div
+                    class="bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-xl border border-gray-100">
+                    <div class="relative">
+                        <img src="assets/images/smartwatch.jpg" alt="Smart Watch" class="w-full h-56 object-cover">
+                        <span
+                            class="absolute top-4 left-4 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded">New</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-gray-800">Smart Watch Series 5</h3>
+                        <p class="text-gray-600 mb-4 text-sm">Track your fitness, receive notifications, and stay
+                            connected with this stylish smartwatch.</p>
+                        <div class="flex justify-between items-center mb-4">
+                            <div>
+                                <span class="text-2xl font-bold text-primary">৳ 8,999</span>
+                                <span class="text-sm text-gray-500 line-through ml-2">৳ 10,500</span>
+                            </div>
+                        </div>
+                        <div class="flex space-x-2">
+                            <button
+                                class="flex-1 bg-primary text-white py-2 px-4 rounded-lg hover:bg-secondary transition duration-300 flex items-center justify-center">
+                                <i class="fas fa-cart-plus mr-2"></i> Add to Cart
+                            </button>
+                            <button
+                                class="flex-1 bg-bdgreen text-white py-2 px-4 rounded-lg hover:bg-green-700 transition duration-300 flex items-center justify-center">
+                                <i class="fas fa-bolt mr-2"></i> Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div
+                    class="bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-xl border border-gray-100">
+                    <img src="assets/images/bluethoot_speaker.png" alt="Bluetooth Speaker"
+                        class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-gray-800">Portable Bluetooth Speaker</h3>
+                        <p class="text-gray-600 mb-4 text-sm">360° immersive sound experience. Perfect for parties,
+                            outdoor activities, and home use.</p>
+                        <div class="flex justify-between items-center mb-4">
+                            <div>
+                                <span class="text-2xl font-bold text-primary">৳ 2,850</span>
+                                <span class="text-sm text-gray-500 line-through ml-2">৳ 3,500</span>
+                            </div>
+                        </div>
+                        <div class="flex space-x-2">
+                            <button
+                                class="flex-1 bg-primary text-white py-2 px-4 rounded-lg hover:bg-secondary transition duration-300 flex items-center justify-center">
+                                <i class="fas fa-cart-plus mr-2"></i> Add to Cart
+                            </button>
+                            <button
+                                class="flex-1 bg-bdgreen text-white py-2 px-4 rounded-lg hover:bg-green-700 transition duration-300 flex items-center justify-center">
+                                <i class="fas fa-bolt mr-2"></i> Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div
+                    class="bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-xl border border-gray-100">
+                    <img src="assets/images/sneakers.jpg" alt="Running Shoes" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-gray-800">Premium Running Shoes</h3>
+                        <p class="text-gray-600 mb-4 text-sm">Lightweight and comfortable running shoes with advanced
+                            cushioning technology.</p>
+                        <div class="flex justify-between items-center mb-4">
+                            <div>
+                                <span class="text-2xl font-bold text-primary">৳ 3,200</span>
+                                <span class="text-sm text-gray-500 line-through ml-2">৳ 3,999</span>
+                            </div>
+                        </div>
+                        <div class="flex space-x-2">
+                            <button
+                                class="flex-1 bg-primary text-white py-2 px-4 rounded-lg hover:bg-secondary transition duration-300 flex items-center justify-center">
+                                <i class="fas fa-cart-plus mr-2"></i> Add to Cart
+                            </button>
+                            <button
+                                class="flex-1 bg-bdgreen text-white py-2 px-4 rounded-lg hover:bg-green-700 transition duration-300 flex items-center justify-center">
+                                <i class="fas fa-bolt mr-2"></i> Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div
+                    class="bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-xl border border-gray-100">
+                    <img src="assets/images/dslr.jpeg" alt="Camera" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-gray-800">Digital Camera DSLR</h3>
+                        <p class="text-gray-600 mb-4 text-sm">Capture life's moments with this high-resolution digital
+                            camera with multiple lenses.</p>
+                        <div class="flex justify-between items-center mb-4">
+                            <div>
+                                <span class="text-2xl font-bold text-primary">৳ 32,500</span>
+                                <span class="text-sm text-gray-500 line-through ml-2">৳ 38,000</span>
+                            </div>
+                        </div>
+                        <div class="flex space-x-2">
+                            <button
+                                class="flex-1 bg-primary text-white py-2 px-4 rounded-lg hover:bg-secondary transition duration-300 flex items-center justify-center">
+                                <i class="fas fa-cart-plus mr-2"></i> Add to Cart
+                            </button>
+                            <button
+                                class="flex-1 bg-bdgreen text-white py-2 px-4 rounded-lg hover:bg-green-700 transition duration-300 flex items-center justify-center">
+                                <i class="fas fa-bolt mr-2"></i> Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div
+                    class="bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-xl border border-gray-100">
+                    <div class="relative">
+                        <img src="assets/images/backpack.jpg" alt="Backpack" class="w-full h-56 object-cover">
+                        <span
+                            class="absolute top-4 left-4 bg-blue-500 text-white text-xs font-bold px-2 py-1 rounded">Best
+                            Seller</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-gray-800">Travel Backpack Pro</h3>
+                        <p class="text-gray-600 mb-4 text-sm">Durable and spacious backpack with multiple compartments
+                            for all your travel needs.</p>
+                        <div class="flex justify-between items-center mb-4">
+                            <div>
+                                <span class="text-2xl font-bold text-primary">৳ 1,899</span>
+                                <span class="text-sm text-gray-500 line-through ml-2">৳ 2,400</span>
+                            </div>
+                        </div>
+                        <div class="flex space-x-2">
+                            <button
+                                class="flex-1 bg-primary text-white py-2 px-4 rounded-lg hover:bg-secondary transition duration-300 flex items-center justify-center">
+                                <i class="fas fa-cart-plus mr-2"></i> Add to Cart
+                            </button>
+                            <button
+                                class="flex-1 bg-bdgreen text-white py-2 px-4 rounded-lg hover:bg-green-700 transition duration-300 flex items-center justify-center">
+                                <i class="fas fa-bolt mr-2"></i> Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="#"
+                    class="inline-block bg-bdgreen text-white font-bold py-3 px-8 rounded-lg hover:bg-green-700 transition duration-300">
+                    View All Products <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <!-- Customer Reviews Section -->
+    <section id="reviews" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-4 text-gray-800">What Our Customers Say</h2>
+            <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">Hear from our satisfied customers across
+                Bangladesh who have experienced our products and services</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="bg-white rounded-lg shadow-md p-6 border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <div
+                            class="w-12 h-12 rounded-full bg-primary text-white flex items-center justify-center font-bold text-lg mr-4">
+                            TA
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-gray-800">Tasnim Ahmed</h3>
+                            <p class="text-sm text-gray-500">From Dhaka</p>
+                            <div class="flex text-yellow-400 mt-1">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"I ordered the wireless headphones and they arrived in just 2 days! The
+                        sound quality is amazing and the battery lasts all day. Highly recommended for anyone looking
+                        for quality audio products in Bangladesh."</p>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-white rounded-lg shadow-md p-6 border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <div
+                            class="w-12 h-12 rounded-full bg-secondary text-white flex items-center justify-center font-bold text-lg mr-4">
+                            RI
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-gray-800">Rafiqul Islam</h3>
+                            <p class="text-sm text-gray-500">From Chittagong</p>
+                            <div class="flex text-yellow-400 mt-1">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"The smartwatch I purchased has been a game-changer for my fitness routine.
+                        The tracking is accurate and the design is sleek. Customer service was also very helpful when I
+                        had questions about the features."</p>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-white rounded-lg shadow-md p-6 border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <div
+                            class="w-12 h-12 rounded-full bg-bdgreen text-white flex items-center justify-center font-bold text-lg mr-4">
+                            FA
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-gray-800">Farhana Akter</h3>
+                            <p class="text-sm text-gray-500">From Sylhet</p>
+                            <div class="flex text-yellow-400 mt-1">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Fast shipping and excellent customer service. The backpack I ordered is
+                        perfect for my university needs and very durable. I've received many compliments on it. Will
+                        definitely shop here again!"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Information Section -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-4 text-gray-800">Get In Touch</h2>
+            <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">Have questions or need assistance? We're here
+                to help you with all your shopping needs</p>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Contact Information -->
+                <div>
+                    <h3 class="text-xl font-bold mb-6 text-gray-800">Our Contact Details</h3>
+
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="bg-primary text-white p-3 rounded-full mr-4">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Our Showroom</h4>
+                                <p class="text-gray-600">Guljar Tower, Shop no 123<br>Chattogram, Bangladesh</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="bg-primary text-white p-3 rounded-full mr-4">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Call Us</h4>
+                                <p class="text-gray-600">+880 1234-567890<br>+880 1987-654321</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="bg-primary text-white p-3 rounded-full mr-4">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Email Us</h4>
+                                <p class="text-gray-600">info@shopeasebd.com<br>support@shopeasebd.com</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="bg-primary text-white p-3 rounded-full mr-4">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Business Hours</h4>
+                                <p class="text-gray-600">Saturday - Thursday: 9AM - 8PM<br>Friday: 3PM - 8PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Media -->
+                    <div class="mt-8">
+                        <h4 class="font-bold text-gray-800 mb-4">Follow Us</h4>
+                        <div class="flex space-x-4">
+                            <a href="#"
+                                class="bg-gray-100 text-gray-700 p-3 rounded-full hover:bg-primary hover:text-white transition duration-300">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#"
+                                class="bg-gray-100 text-gray-700 p-3 rounded-full hover:bg-primary hover:text-white transition duration-300">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#"
+                                class="bg-gray-100 text-gray-700 p-3 rounded-full hover:bg-primary hover:text-white transition duration-300">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                            <a href="#"
+                                class="bg-gray-100 text-gray-700 p-3 rounded-full hover:bg-primary hover:text-white transition duration-300">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="bg-gray-50 p-8 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-bold mb-6 text-gray-800">Send Us a Message</h3>
+
+                    <form class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-gray-700 font-medium mb-2">Your Full Name</label>
+                            <input type="text" id="name"
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition duration-300"
+                                placeholder="Enter your name">
+                        </div>
+
+                        <div>
+                            <label for="email" class="block text-gray-700 font-medium mb-2">Email Address</label>
+                            <input type="email" id="email"
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition duration-300"
+                                placeholder="Enter your email">
+                        </div>
+
+                        <div>
+                            <label for="phone" class="block text-gray-700 font-medium mb-2">Phone Number</label>
+                            <input type="tel" id="phone"
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition duration-300"
+                                placeholder="Enter your phone number">
+                        </div>
+
+                        <div>
+                            <label for="message" class="block text-gray-700 font-medium mb-2">Your Message</label>
+                            <textarea id="message" rows="5"
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition duration-300"
+                                placeholder="How can we help you?"></textarea>
+                        </div>
+
+                        <button type="submit"
+                            class="w-full bg-primary text-white font-bold py-3 px-4 rounded-lg hover:bg-secondary transition duration-300 flex items-center justify-center">
+                            <i class="fas fa-paper-plane mr-2"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-16 bg-gradient-to-r from-primary to-bdgreen text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-4">Stay Updated with Our Latest Offers</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Subscribe to our newsletter and be the first to know about new
+                products, exclusive deals, and special promotions</p>
+
+            <form class="max-w-md mx-auto flex flex-col sm:flex-row gap-4">
+                <input type="email" placeholder="Your email address"
+                    class="flex-grow px-4 py-3 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-accent">
+                <button type="submit"
+                    class="bg-accent text-white font-bold py-3 px-6 rounded-lg hover:bg-yellow-500 transition duration-300 flex items-center justify-center">
+                    <i class="fas fa-paper-plane mr-2"></i> Subscribe
+                </button>
+            </form>
+
+            <p class="mt-4 text-sm opacity-80">We respect your privacy. You can unsubscribe at any time.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div class="md:col-span-2">
+                    <h3 class="text-2xl font-bold mb-4 flex items-center">
+                        <i class="fas fa-store mr-2 text-bdgreen"></i>
+                        ShopEase<span class="text-bdgreen">BD</span>
+                    </h3>
+                    <p class="text-gray-400 mb-4">Your trusted online shopping destination in Bangladesh. We offer
+                        quality products, competitive prices, and excellent customer service.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-youtube text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-whatsapp text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Home</a></li>
+                        <li><a href="#products"
+                                class="text-gray-400 hover:text-white transition duration-300">Products</a></li>
+                        <li><a href="#reviews" class="text-gray-400 hover:text-white transition duration-300">Customer
+                                Reviews</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition duration-300">Contact
+                                Us</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Track Order</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Customer Service -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Customer Service</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Shipping
+                                Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Return &
+                                Refund</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">FAQ</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Privacy
+                                Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-300">Terms &
+                                Conditions</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 ShopEase BD. All rights reserved. | Developed with <i
+                        class="fas fa-heart text-red-500"></i> </p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
